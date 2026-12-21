@@ -1,57 +1,84 @@
 <div align="center">
 
-# Hi there, I'm phongtapcode 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=200&section=header&text=phongtapcode&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=70A5FD&center=true&vCenter=true&width=435&lines=Fullstack+Developer;Always+Learning+New+Things;Building+Cool+Stuff)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=Fullstack+Developer;Shopify+Theme+Developer;Building+AI-powered+Experiences;Learn.+Build.+Improve.+Repeat.)](https://github.com/phongtapcode)
 
-[![GitHub followers](https://img.shields.io/github/followers/phongtapcode?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917)](https://github.com/phongtapcode)
-[![GitHub User's stars](https://img.shields.io/github/stars/phongtapcode?style=for-the-badge&logo=github&color=0891b2&labelColor=1c1917)](https://github.com/phongtapcode)
-[![Profile Views](https://komarev.com/ghpvc/?username=phongtapcode&style=for-the-badge&color=blueviolet)](https://github.com/phongtapcode)
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-*I build things, learn fast, and enjoy coding every day 🚀*
+[![Followers](https://img.shields.io/github/followers/phongtapcode?style=flat-square&logo=github&color=238636&labelColor=161b22)](https://github.com/phongtapcode?tab=followers)
+[![Stars](https://img.shields.io/github/stars/phongtapcode?style=flat-square&logo=github&color=238636&labelColor=161b22)](https://github.com/phongtapcode)
+[![Views](https://komarev.com/ghpvc/?username=phongtapcode&style=flat-square&color=238636)](https://github.com/phongtapcode)
 
 </div>
 
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/phongtapcode/phongtapcode/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/phongtapcode)
-
-</div>
-
----
-
-## 🎯 Current Focus
+## `> whoami`
 
 ```text
-💻 Learning     Web Development / Backend
-🚀 Building     Personal Projects
-💬 Ask me about JavaScript, NodeJS, Web
-⚡ Fun fact     I love clean and simple code
+┌── phongtapcode@github
+│
+├── Role       Fullstack & Shopify Developer
+├── Location   Vietnam
+├── Focus      Web Development · E-commerce · AI
+├── Building   Modern web experiences & personal projects
+└── Mindset    Keep learning. Keep building.
+```
+
+## `> tech --stack`
+
+<div align="center">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs&theme=dark" alt="Frontend technologies" />
+
+**Backend & Tools**
+
+<img src="https://skillicons.dev/icons?i=nodejs,git,github,vscode&theme=dark" alt="Backend and development tools" />
+
+**E-commerce & AI**
+
+![Shopify](https://img.shields.io/badge/Shopify-161b22?style=for-the-badge&logo=shopify&logoColor=95BF47)
+![Liquid](https://img.shields.io/badge/Liquid-161b22?style=for-the-badge&logo=shopify&logoColor=95BF47)
+![AI Development](https://img.shields.io/badge/AI_Development-161b22?style=for-the-badge&logo=openai&logoColor=39d353)
+
+</div>
+
+## `> git log --graph`
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=phongtapcode&bg_color=0d1117&color=39d353&line=26a641&point=ffffff&area=true&area_color=238636&hide_border=true" alt="GitHub activity graph" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=phongtapcode&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phongtapcode&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9" alt="Top languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=phongtapcode&theme=github-dark&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353" alt="GitHub streak" />
+
+</div>
+
+## `> contribution --snake`
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/phongtapcode/phongtapcode/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+
+</div>
+
+## `> current --focus`
+
+- [x] Frontend & Shopify theme development
+- [ ] Fullstack applications and scalable architecture
+- [ ] AI agents and workflow automation
+- [ ] Creative coding and interactive web experiences
+- [ ] Building useful personal projects
+
+## `> connect`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/Explore_my_repositories-161b22?style=for-the-badge&logo=github&logoColor=39d353)](https://github.com/phongtapcode?tab=repositories)
+
+**Learn continuously. Build intentionally.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=100&section=footer" />
+
+</div>
